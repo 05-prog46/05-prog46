@@ -1,63 +1,111 @@
-# ✨ DIVYA TAVTI
+# 👋 Hi, I'm Divya!
 
-### Cybersecurity Student | Python Developer | Aspiring Security Analyst
+### 🛡️ Aspiring SOC Analyst | Cybersecurity Enthusiast
 
----
+I'm a final-year BCA student specializing in Cybersecurity, passionate about information security, threat detection, network security, and Security Operations.
 
-### 👩‍💻 About Me
-
-Hello! I'm Divya, a BCA Cybersecurity student interested in cybersecurity, network security, and Python development.
-
-- 🎓 Pursuing BCA with Specialisation in Cybersecurity.
-- 🔐 Interested in Information Security and Threat Analysis.
-- 🐍 Learning Python and programming fundamentals.
-- 🌐 Exploring Network Security and Vulnerability Assessment.
-- 💻 Building practical cybersecurity projects.
-- 🎯 Working towards becoming a Security Analyst.
+I enjoy learning through hands-on labs, practical investigations, and cybersecurity projects. My current focus is developing technical skills in SOC operations, SIEM monitoring, vulnerability assessment, and incident analysis.
 
 ---
 
-### 🛠️ Technical Skills
+## 🎯 Career Focus
 
-**Programming Languages**
-- Python
-- Java (Learning)
-- HTML & CSS (Learning)
+- Security Operations Center (SOC)
+- Threat Detection & Analysis
+- SIEM Monitoring
+- Incident Response
+- Network Security
 
-**Cybersecurity & Networking**
-- Network Scanning
-- Phishing Email Analysis
-- Password Security
-- Security Auditing
-- Threat Intelligence
+---
 
-**Tools & Platforms**
+## 🧠 Technical Skills
+
+| Category | Skills |
+|---|---|
+| Cybersecurity | Threat Intelligence, Phishing Analysis, Vulnerability Assessment |
+| Network Security | Network Scanning, Firewall Configuration, Network Analysis |
+| SIEM | Splunk, Log Analysis, Dashboard Creation, Alerts |
+| Security Concepts | CIA Triad, OSI Model, TCP/IP, Authentication |
+| Programming | Python, Basic Scripting |
+| Version Control | Git, GitHub |
+
+---
+
+## 🛠️ Tools & Technologies
+
+**Operating Systems**
 - Kali Linux
+- Ubuntu Linux
+- Windows
+
+**Security Tools**
+- Splunk
 - Nmap
 - Wireshark
-- Splunk
+- VirusTotal
+- TryHackMe
+
+**Development & Virtualization**
+- Python
 - Git & GitHub
+- VirtualBox
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| [Password Security Suite](https://github.com/05-prog46/Password-Security_Suite) | Python-based password security auditing and analysis. |
-| [Python Password Generator](https://github.com/05-prog46/Python-password-generator) | Generates secure random passwords using Python. |
-| [Network Port Scanning](https://github.com/05-prog46/Task-1-Network-Port-Scanning) | Practical network scanning and reconnaissance. |
-| [Phishing Email Analysis](https://github.com/05-prog46/Elevate-Labs-Task-2-Phishing-Analysis) | Analysing phishing indicators and email security. |
+### 1. Password Security Suite
+A Python-based password security auditing project.
+
+- Password strength assessment
+- Entropy estimation
+- Dictionary-based password checking
+- Automated security audit reports
+
+🔗 [View Repository](https://github.com/05-prog46/Password-Security_Suite)
+
+### 2. Firewall Configuration
+Hands-on firewall configuration and network security practical.
+
+- Firewall rules and configuration
+- Network traffic control
+- Security testing and documentation
+
+🔗 [View Repository](https://github.com/05-prog46/Elevate-Labs-Task-4-Firewall-Configuration)
 
 ---
 
-### 📚 Currently Learning
+## 🔍 Cybersecurity Practical Experience
 
-- Network Security
-- Security Operations Centre (SOC)
-- Threat Intelligence
-- Python Programming
-- SIEM and Log Analysis
+Hands-on assignments and investigations involving:
+
+- **Phishing Email Analysis:** Examining email headers, SPF, DKIM, and suspicious URLs.
+- **Network Scanning:** Host discovery and network scanning using Nmap.
+- **Threat Intelligence:** Investigating suspicious indicators and potential threats.
+- **Brute Force Investigation:** Analysing authentication logs using Splunk.
+- **Vulnerability Assessment:** Practising vulnerability scanning and assessment.
+- **Firewall Configuration:** Understanding and implementing firewall rules.
+- **Network Analysis:** Exploring network traffic using Wireshark.
+
+---
+
+## 📚 Currently Learning
+
+- SOC Operations and Monitoring
+- SIEM Administration
+- Security Event Analysis
+- Incident Detection and Response
+- Threat Hunting
+- Advanced Network Security
+
+---
+
+## 💻 Development Environment
+
+- Kali Linux & Ubuntu Linux
+- Windows
+- Oracle VirtualBox
+- GitHub
 
 ---
 
@@ -68,4 +116,5 @@ Hello! I'm Divya, a BCA Cybersecurity student interested in cybersecurity, netwo
 
 ---
 
-⭐ *Learning, building and growing in cybersecurity.*
+### ⭐ Learning Every Day. Building Practical Skills. Growing in Cybersecurity.
+
